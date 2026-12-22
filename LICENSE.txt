@@ -1,0 +1,24 @@
+PolyBuilder engine - licence
+Copyright (c) 2026 Viktor Khasenko. All rights reserved.
+
+The PolyBuilder engine is the program "polybuilder" and the Smart Mesh model "topology_net.pbtn" that comes with it. It is not
+open source. The files published here are the built program only.
+
+You may
+  - use the engine free of charge, on computers that you own or control, together with PolyBuilder for Blender, for private
+    and for commercial work, at home, in a studio or at a school;
+  - keep, sell and publish what you make with it. It is yours; no royalties, no credit asked;
+  - pass the complete, unchanged download on to other people, free of charge, with this licence in it.
+
+You may not
+  - sell, rent or sublicense the engine, or put it into another product;
+  - decompile, disassemble or reverse-engineer it, except where the law allows you to do so anyway;
+  - remove its copyright and licence notices.
+
+The engine is provided as it is, without a promise that it will suit a particular purpose or be free of mistakes. Nothing in
+this licence limits a right or a liability that the law does not allow to be limited; if you are a consumer, your legal
+rights stay. The full agreement is the one shown in PolyBuilder for Blender (legal/terms.html in the add-on); where the two
+differ, the agreement in the add-on counts. It is governed by the law of England and Wales.
+
+The Python scripts of PolyBuilder for Blender are a different work, under the GNU GPL version 3 or later.
+Other people's software in the engine: THIRD_PARTY.txt.
